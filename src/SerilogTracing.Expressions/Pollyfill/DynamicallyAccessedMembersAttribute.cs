@@ -13,7 +13,8 @@
 // limitations under the License.
 
 #if NETSTANDARD2_0
-namespace SerilogTracing.Expressions.Pollyfill;
+// ReSharper disable once CheckNamespace
+namespace System.Diagnostics.CodeAnalysis;
 
 class DynamicallyAccessedMembersAttribute(DynamicallyAccessedMemberTypes memberTypes) : Attribute
 {
