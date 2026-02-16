@@ -8,7 +8,6 @@ Here's the output of the included [example application](https://github.com/seril
 
 ![SerilogTracing terminal output](https://raw.githubusercontent.com/serilog-tracing/serilog-tracing/dev/assets/terminal-output.png)
 
-The same trace displayed in Seq:
 
 ![SerilogTracing Seq output](https://raw.githubusercontent.com/serilog-tracing/serilog-tracing/dev/assets/seq-output.png)
 
